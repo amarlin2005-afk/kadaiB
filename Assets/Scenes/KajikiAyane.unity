@@ -39797,7 +39797,7 @@ PrefabInstance:
     - target: {fileID: 1571401446828467379, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f4171ad4972ea4d0b902d7512de8ac93, type: 2}
+      objectReference: {fileID: 2100000, guid: 24bede9ed12384e8d9b12d30a2d68c11, type: 2}
     - target: {fileID: 1905780920979527722, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.28205
@@ -39810,6 +39810,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: InteractiveFloor
       objectReference: {fileID: 0}
+    - target: {fileID: 3382709432029842673, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3837894663385784871, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
       propertyPath: _sensorObjectManager
       value: 
@@ -39817,7 +39821,7 @@ PrefabInstance:
     - target: {fileID: 4910188453780198564, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
       propertyPath: m_TargetTexture
       value: 
-      objectReference: {fileID: 1616817278}
+      objectReference: {fileID: 1661485334}
     - target: {fileID: 6297605576093970500, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.28205
@@ -39880,7 +39884,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6297605576093970500, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
       insertIndex: 6
       addedObject: {fileID: 1570801432}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3382709432029842673, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1934225248}
   m_SourcePrefab: {fileID: 100100000, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
 --- !u!1 &1066830223
 GameObject:
@@ -45407,7 +45414,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1570801432
 Transform:
   m_ObjectHideFlags: 0
@@ -45470,7 +45477,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f4171ad4972ea4d0b902d7512de8ac93, type: 2}
+  - {fileID: 2100000, guid: 24bede9ed12384e8d9b12d30a2d68c11, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -45502,7 +45509,7 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1570801431}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
---- !u!84 &1616817278
+--- !u!84 &1661485334
 RenderTexture:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -55436,6 +55443,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1934225243 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3382709432029842673, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
+  m_PrefabInstance: {fileID: 1053390931}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &1934225246 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1571401446828467379, guid: d5bff10ff706fed418937ef2ca81feaa, type: 3}
+  m_PrefabInstance: {fileID: 1053390931}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1934225248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1934225243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bd697798eec54d04bc1ff660a5f4f39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteSheetLoop
+  targetRenderer: {fileID: 1934225246}
+  fps: 5
 --- !u!1 &1948996094
 GameObject:
   m_ObjectHideFlags: 0

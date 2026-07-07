@@ -22,7 +22,7 @@ Material:
   m_PrefabAsset: {fileID: 0}
   m_Name: mat_floor
   m_Shader: {fileID: 4800000, guid: 650dd9526735d5b46b79224bc6e94025, type: 3}
-  m_Parent: {fileID: 2100000, guid: e72eec58ffde643a1aa46d98dd9ad06f, type: 2}
+  m_Parent: {fileID: 2100000, guid: 24bede9ed12384e8d9b12d30a2d68c11, type: 2}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - _SURFACE_TYPE_TRANSPARENT
